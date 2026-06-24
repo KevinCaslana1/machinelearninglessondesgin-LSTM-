@@ -1,0 +1,51 @@
+{
+  "stock_rows": 2051,
+  "feature_rows": 2031,
+  "stock_date_range": [
+    "2018-01-02",
+    "2026-06-18"
+  ],
+  "close_summary": {
+    "count": 2051.0,
+    "mean": 13.434866,
+    "std": 3.440916,
+    "min": 8.6,
+    "25%": 11.06,
+    "50%": 12.3,
+    "75%": 14.895,
+    "max": 25.01
+  },
+  "missing_values": {
+    "date": 0,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "close": 0,
+    "volume": 0
+  },
+  "feature_missing_values": {
+    "date": 0,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "close": 0,
+    "volume": 0,
+    "return_1": 0,
+    "return_5": 0,
+    "volatility_5": 0,
+    "ma_5": 0,
+    "ma_10": 0,
+    "ma_20": 0,
+    "volume_change": 0,
+    "rsi_14": 0,
+    "macd": 0,
+    "macd_signal": 0,
+    "macd_hist": 0,
+    "sentiment_score": 0,
+    "news_count": 0,
+    "sentiment_3d_mean": 0,
+    "target_next_close": 0,
+    "dataset_name": 0
+  },
+  "news_rows": 2
+}

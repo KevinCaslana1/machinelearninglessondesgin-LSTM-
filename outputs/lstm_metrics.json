@@ -1,0 +1,38 @@
+{
+  "model": "lstm",
+  "lookback": 20,
+  "features": [
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "return_1",
+    "return_5",
+    "volatility_5",
+    "ma_5",
+    "ma_10",
+    "ma_20",
+    "rsi_14",
+    "macd",
+    "macd_signal",
+    "macd_hist",
+    "volume_change",
+    "sentiment_score",
+    "sentiment_3d_mean",
+    "news_count"
+  ],
+  "metrics": {
+    "rmse": 9.816753267468602,
+    "mae": 6.0500054359436035,
+    "mape": 0.47366803884506226,
+    "r2": -6.996670722961426
+  },
+  "backtest": {
+    "strategy_total_return": -0.1343209517302809,
+    "benchmark_total_return": -0.11162877082824707,
+    "trading_days": 2011,
+    "buy_days": 971,
+    "win_rate_when_buy": 0.4727085478887745
+  }
+}

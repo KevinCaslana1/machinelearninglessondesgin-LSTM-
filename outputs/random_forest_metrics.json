@@ -1,0 +1,16 @@
+{
+  "model": "random_forest",
+  "metrics": {
+    "rmse": 0.45449423353121,
+    "mae": 0.3150151106623809,
+    "mape": 0.022296154159463347,
+    "r2": 0.9828592338404495
+  },
+  "backtest": {
+    "strategy_total_return": 0.21066242335304608,
+    "benchmark_total_return": -0.11162877082824707,
+    "trading_days": 2011,
+    "buy_days": 825,
+    "win_rate_when_buy": 0.4860606060606061
+  }
+}

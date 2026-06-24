@@ -1,0 +1,16 @@
+{
+  "model": "linear_regression",
+  "metrics": {
+    "rmse": 1.9396510335359225,
+    "mae": 1.1341350078582764,
+    "mape": 0.08694212138652802,
+    "r2": 0.6878088116645813
+  },
+  "backtest": {
+    "strategy_total_return": 0.3120013349262154,
+    "benchmark_total_return": -0.11162877082824707,
+    "trading_days": 2011,
+    "buy_days": 992,
+    "win_rate_when_buy": 0.49193548387096775
+  }
+}
